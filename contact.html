@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joy — Contact</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="script.js" defer></script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <a href="index.html" class="brand">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21c-4-3-7-7-7-11a7 7 0 0 1 14 0c0 4-3 8-7 11z"/><path d="M12 12v9"/></svg>
+    Joy
+  </a>
+
+  <ul class="navbar-links">
+    <li class="navbar-link"><a href="index.html">Home</a></li>
+    <li class="navbar-link"><a href="collection.html">Collection</a></li>
+    <li class="navbar-link"><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+
+  <button class="navbar-menu-toggle" onclick="showNavbar()" aria-label="Open menu">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+</nav>
+
+<!-- Side navbar (mobile) -->
+<div class="side-navbar-backdrop" onclick="closeNavbar()"></div>
+<div class="side-navbar">
+  <button class="side-navbar-close" onclick="closeNavbar()" aria-label="Close menu">
+    <i class="fa-solid fa-xmark"></i>
+  </button>
+  <ul class="side-navbar-links">
+    <li class="side-navbar-link"><a href="index.html">Home</a></li>
+    <li class="side-navbar-link"><a href="collection.html">Collection</a></li>
+    <li class="side-navbar-link"><a href="contact.html">Contact</a></li>
+  </ul>
+</div>
+
+<!-- Contact -->
+<section class="contact-section">
+  <div class="contact-intro">
+    <p class="eyebrow">Get in touch</p>
+    <h1>We'd love to hear from you.</h1>
+    <p>Questions about an order, a fit, or a return — send a note and we'll reply within one working day.</p>
+
+    <div class="contact-detail">
+      <i class="fa-solid fa-envelope"></i>
+      <div>
+        <h4>Email</h4>
+        <p>hello@joy.com</p>
+      </div>
+    </div>
+    <div class="contact-detail">
+      <i class="fa-solid fa-phone"></i>
+      <div>
+        <h4>Phone</h4>
+        <p>+91 98765 43210</p>
+      </div>
+    </div>
+    <div class="contact-detail">
+      <i class="fa-solid fa-location-dot"></i>
+      <div>
+        <h4>Studio</h4>
+        <p>Tiruchirappalli, Tamil Nadu, India</p>
+      </div>
+    </div>
+  </div>
+
+  <form class="contact-form" id="contact-form">
+    <div class="form-row">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@email.com" required>
+      </div>
+    </div>
+    <div class="form-group full" style="margin-bottom:20px;">
+      <label for="subject">Subject</label>
+      <input type="text" id="subject" name="subject" placeholder="What's this about?">
+    </div>
+    <div class="form-group full" style="margin-bottom:24px;">
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Tell us a bit more" required></textarea>
+    </div>
+    <button type="submit" class="contact-submit">Send message</button>
+    <p class="form-note" id="form-note">Thanks — your message has been noted. We'll reply by email soon.</p>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-box-1">
+      <h2 class="headingtext">Joy</h2>
+      <p>Considered clothing, made to be worn often and repaired, not replaced.</p>
+      <div class="fotter-icon-container">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+      </div>
+    </div>
+  </div>
+  <p>© 2026 Joy.com</p>
+</footer>
+
+<script>
+  // Demo-only submit handler — no backend wired up yet.
+  document.getElementById("contact-form").addEventListener("submit", function(e){
+    e.preventDefault();
+    document.getElementById("form-note").classList.add("visible");
+    this.reset();
+  });
+</script>
+
+</body>
+</html>

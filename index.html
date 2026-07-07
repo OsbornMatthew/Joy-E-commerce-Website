@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joy — Dress Deliberately</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="script.js" defer></script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <a href="index.html" class="brand">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21c-4-3-7-7-7-11a7 7 0 0 1 14 0c0 4-3 8-7 11z"/><path d="M12 12v9"/></svg>
+    Joy
+  </a>
+
+  <ul class="navbar-links">
+    <li class="navbar-link"><a href="index.html" class="active">Home</a></li>
+    <li class="navbar-link"><a href="collection.html">Collection</a></li>
+    <li class="navbar-link"><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <button class="navbar-menu-toggle" onclick="showNavbar()" aria-label="Open menu">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+</nav>
+
+<!-- Side navbar (mobile) -->
+<div class="side-navbar-backdrop" onclick="closeNavbar()"></div>
+<div class="side-navbar">
+  <button class="side-navbar-close" onclick="closeNavbar()" aria-label="Close menu">
+    <i class="fa-solid fa-xmark"></i>
+  </button>
+  <ul class="side-navbar-links">
+    <li class="side-navbar-link"><a href="index.html">Home</a></li>
+    <li class="side-navbar-link"><a href="collection.html">Collection</a></li>
+    <li class="side-navbar-link"><a href="contact.html">Contact</a></li>
+  </ul>
+</div>
+
+<!-- Hero -->
+<header class="header">
+  <div class="header-copy">
+    <p class="eyebrow">New Season</p>
+    <h1>Dress deliberately.</h1>
+    <p>Considered fashion cut from natural fibers and quiet color — built for the way you actually move through your day.</p>
+    <button class="header-button">Shop the collection</button>
+  </div>
+
+  <div class="header-visual">
+    <img class="header-image" src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=700&h=800&fit=crop" alt="Model wearing a piece from the new Joy collection">
+  </div>
+</header>
+
+<!-- Services -->
+<section class="service">
+  <div class="service-container-1">
+    <h2>We provide the best<br>customer experience</h2>
+    <p>Every order is checked by hand before it leaves us — fit, finish, and stitching, every time.</p>
+  </div>
+
+  <div class="service-container-2">
+    <div>
+      <i class="fa-regular fa-face-smile"></i>
+      <h4>Satisfaction guaranteed</h4>
+      <p>Not right? Send it back within 30 days, no questions, no restocking fee.</p>
+    </div>
+    <div>
+      <i class="fa-solid fa-seedling"></i>
+      <h4>New arrivals weekly</h4>
+      <p>Small, considered drops instead of constant noise — so there's always something worth a second look.</p>
+    </div>
+    <div>
+      <i class="fa-solid fa-truck-fast"></i>
+      <h4>Fast, free shipping</h4>
+      <p>Every order over ₹999 ships free and arrives within 3–5 working days.</p>
+    </div>
+  </div>
+</section>
+
+<div class="branch-divider">
+  <svg viewBox="0 0 200 20" fill="none" stroke="currentColor" stroke-width="1.2">
+    <path d="M0 10 H200"/>
+    <path d="M100 10 C 96 4, 88 4, 84 10 C 88 16, 96 16, 100 10 Z"/>
+    <path d="M120 10 C 116 4, 108 4, 104 10 C 108 16, 116 16, 120 10 Z"/>
+    <path d="M80 10 C 76 4, 68 4, 64 10 C 68 16, 76 16, 80 10 Z"/>
+  </svg>
+</div>
+
+<!-- New Arrival -->
+<div class="section-heading">
+  <h2>New Arrival</h2>
+  <a href="collection.html">View all</a>
+</div>
+<div class="new-arrival">
+  <div class="new-arrival-container">
+    <img class="header-image" src="https://loremflickr.com/400/500/dress?lock=1" alt="New arrival dress, style one">
+    <button>Shop now <i class="fa-solid fa-arrow-right"></i></button>
+  </div>
+  <div class="new-arrival-container">
+    <img class="header-image" src="https://loremflickr.com/400/500/dress?lock=2" alt="New arrival dress, style two">
+    <button>Shop now <i class="fa-solid fa-arrow-right"></i></button>
+  </div>
+  <div class="new-arrival-container">
+    <img class="header-image" src="https://loremflickr.com/400/500/dress?lock=3" alt="New arrival dress, style three">
+    <button>Shop now <i class="fa-solid fa-arrow-right"></i></button>
+  </div>
+  <div class="new-arrival-container">
+    <img class="header-image" src="https://loremflickr.com/400/500/dress?lock=4" alt="New arrival dress, style four">
+    <button>Shop now <i class="fa-solid fa-arrow-right"></i></button>
+  </div>
+</div>
+
+<!-- Most Wanted -->
+<div class="section-heading">
+  <h2>Most Wanted</h2>
+  <a href="collection.html">View all</a>
+</div>
+<div class="new-arrival">
+  <div class="new-arrival-container">
+    <img class="header-image" src="https://loremflickr.com/400/500/dress?lock=5" alt="Most wanted dress, style one">
+    <button>Shop now <i class="fa-solid fa-arrow-right"></i></button>
+  </div>
+  <div class="new-arrival-container">
+    <img class="header-image" src="https://loremflickr.com/400/500/dress?lock=6" alt="Most wanted dress, style two">
+    <button>Shop now <i class="fa-solid fa-arrow-right"></i></button>
+  </div>
+  <div class="new-arrival-container">
+    <img class="header-image" src="https://loremflickr.com/400/500/dress?lock=7" alt="Most wanted dress, style three">
+    <button>Shop now <i class="fa-solid fa-arrow-right"></i></button>
+  </div>
+  <div class="new-arrival-container">
+    <img class="header-image" src="https://loremflickr.com/400/500/dress?lock=8" alt="Most wanted dress, style four">
+    <button>Shop now <i class="fa-solid fa-arrow-right"></i></button>
+  </div>
+</div>
+
+<!-- Newsletter -->
+<section class="news">
+  <h2>Join the newsletter</h2>
+  <p>One email a month — new arrivals, restocks, and nothing else.</p>
+  <div class="news-form">
+    <input type="email" placeholder="Enter your email" aria-label="Email address">
+    <button>Subscribe</button>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-box-1">
+      <h2 class="headingtext">Joy</h2>
+      <p>Considered clothing, made to be worn often and repaired, not replaced.</p>
+      <div class="fotter-icon-container">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+      </div>
+    </div>
+  </div>
+  <p>© 2026 Joy.com</p>
+</footer>
+
+</body>
+</html>

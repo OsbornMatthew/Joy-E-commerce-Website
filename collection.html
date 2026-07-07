@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joy — Collection</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="collection.js" defer></script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <a href="index.html" class="brand">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21c-4-3-7-7-7-11a7 7 0 0 1 14 0c0 4-3 8-7 11z"/><path d="M12 12v9"/></svg>
+    Joy
+  </a>
+
+  <ul class="navbar-links">
+    <li class="navbar-link"><a href="index.html">Home</a></li>
+    <li class="navbar-link"><a href="collection.html" class="active">Collection</a></li>
+    <li class="navbar-link"><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <button class="navbar-menu-toggle" onclick="showNavbar()" aria-label="Open menu">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+</nav>
+
+<!-- Side navbar (mobile) -->
+<div class="side-navbar-backdrop" onclick="closeNavbar()"></div>
+<div class="side-navbar">
+  <button class="side-navbar-close" onclick="closeNavbar()" aria-label="Close menu">
+    <i class="fa-solid fa-xmark"></i>
+  </button>
+  <ul class="side-navbar-links">
+    <li class="side-navbar-link"><a href="index.html">Home</a></li>
+    <li class="side-navbar-link"><a href="collection.html">Collection</a></li>
+    <li class="side-navbar-link"><a href="contact.html">Contact</a></li>
+  </ul>
+</div>
+
+<!-- Products -->
+<section class="product-section">
+  <p class="eyebrow">Full Collection</p>
+  <h1>Shop everything</h1>
+  <p class="lede">Search by name to find a piece — the grid narrows as you type.</p>
+
+  <div class="product-search">
+    <input type="text" id="search" placeholder="Search, e.g. &quot;black&quot;" aria-label="Search products">
+    <i class="fa-solid fa-magnifying-glass"></i>
+  </div>
+
+  <div class="products" id="products">
+    <div class="products-box">
+      <img src="https://loremflickr.com/400/500/whitedress?lock=1" alt="White shirt">
+      <p>White Shirt</p>
+    </div>
+    <div class="products-box">
+      <img src="https://loremflickr.com/400/500/blackdress?lock=1" alt="Black shirt">
+      <p>Black Shirt</p>
+    </div>
+    <div class="products-box">
+      <img src="https://loremflickr.com/400/500/olivedress?lock=1" alt="Olive shirt">
+      <p>Olive Shirt</p>
+    </div>
+    <div class="products-box">
+      <img src="https://loremflickr.com/400/500/reddress?lock=1" alt="Red shirt">
+      <p>Red Shirt</p>
+    </div>
+
+    <p class="products-empty hidden" id="products-empty">No pieces match that search — try a different name or color.</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-box-1">
+      <h2 class="headingtext">Joy</h2>
+      <p>Considered clothing, made to be worn often and repaired, not replaced.</p>
+      <div class="fotter-icon-container">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+      </div>
+    </div>
+  </div>
+  <p>© 2026 Joy.com</p>
+</footer>
+
+</body>
+</html>
